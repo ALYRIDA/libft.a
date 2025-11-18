@@ -109,7 +109,7 @@ make re	Re-compiles everything (fclean + all).
 Example:
 
 bash
-git clone https://github.com/your_username/your_libft.git
+git clone https://github.com/ALYRIDA/libft.a.git
 cd your_libft
 make
 Author: aareslan
